@@ -323,7 +323,7 @@ class TaskBadge extends HTMLElement {
             </style>
 
             <span class="badge">
-                Total tasques: ${count}
+                Total tasks: ${count}
             </span>
         `;
   }
